@@ -10,7 +10,7 @@ class IAFinanceira:
         self.db.criar_tabela()
 
     def treinar(self):
-        try: # Note o recuo aqui
+        try: 
             # Agora lemos de um arquivo externo, como um sistema real
             df = pd.read_csv('dados_treino.csv')
             
