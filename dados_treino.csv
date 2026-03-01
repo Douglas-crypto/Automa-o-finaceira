@@ -1,0 +1,11 @@
+valor,tipo,categoria
+15.50,0,Transporte
+12.00,0,Transporte
+55.30,0,Alimentação
+89.90,0,Alimentação
+1200.00,1,Moradia
+1350.00,1,Moradia
+450.00,1,Lazer
+200.00,0,Lazer
+150.00,1,Saúde
+60.00,0,Saúde
